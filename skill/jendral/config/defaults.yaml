@@ -1,0 +1,8 @@
+language: id
+timezone: Asia/Jakarta
+primary_image_reference: selin
+selin_trigger_word: selin
+approval_before_paid_services: true
+approval_before_batch_generation: true
+run_upstream_scripts_automatically: false
+load_only_relevant_modules: true

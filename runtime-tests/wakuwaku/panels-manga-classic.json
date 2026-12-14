@@ -1,0 +1,65 @@
+{
+  "page": {
+    "width": 1820,
+    "height": 2570,
+    "bleed": 20,
+    "presetKey": "b5",
+    "presetName": "B5 (182x257mm)",
+    "backgroundColor": "#ffffff"
+  },
+  "canvas": {
+    "width": 1780,
+    "height": 2530
+  },
+  "template": "manga-classic",
+  "panels": [
+    {
+      "x": 8,
+      "y": 8,
+      "width": 878,
+      "height": 1253
+    },
+    {
+      "x": 894,
+      "y": 8,
+      "width": 878,
+      "height": 1253
+    },
+    {
+      "x": 8,
+      "y": 1269,
+      "width": 582.6666666666666,
+      "height": 1253
+    },
+    {
+      "x": 598.6666666666666,
+      "y": 1269,
+      "width": 582.6666666666666,
+      "height": 1253
+    },
+    {
+      "x": 1189.3333333333333,
+      "y": 1269,
+      "width": 582.6666666666666,
+      "height": 1253
+    }
+  ],
+  "summary": {
+    "4koma": 4,
+    "4koma-vertical": 4,
+    "2x3-grid": 6,
+    "3x2-grid": 6,
+    "shonen-6": 6,
+    "shonen-5": 5,
+    "webtoon-strip": 5,
+    "manga-classic": 5,
+    "splash-right": 3,
+    "splash-left": 3,
+    "diagonal-split": 3,
+    "l-shape": 3,
+    "tiered-3": 3,
+    "asymmetric-4": 4,
+    "wide-top": 3,
+    "wide-bottom": 3
+  }
+}

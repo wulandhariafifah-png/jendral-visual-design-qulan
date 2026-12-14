@@ -1,0 +1,45 @@
+{
+  "slides": 5,
+  "size": "1080x1350",
+  "ratio": "4:5",
+  "files": [
+    {
+      "path": "/home/hatch/workspace/jendral-visual-design/runtime-tests/carousel/out/slide-01.jpg",
+      "bytes": 114770,
+      "type": "cover",
+      "alt": "Sampul uji render carousel lokal oleh Jendral.",
+      "text": "Contoh aman tanpa jaringan dan tanpa kredensial Uji render carousel lokal"
+    },
+    {
+      "path": "/home/hatch/workspace/jendral-visual-design/runtime-tests/carousel/out/slide-02.jpg",
+      "bytes": 84203,
+      "type": "text",
+      "alt": "Slide teks tentang satu ide per slide.",
+      "text": "Satu ide per slide Slide ini membuktikan renderer Pillow berjalan di lingkungan terisolasi."
+    },
+    {
+      "path": "/home/hatch/workspace/jendral-visual-design/runtime-tests/carousel/out/slide-03.jpg",
+      "bytes": 95038,
+      "type": "step",
+      "alt": "Langkah satu tentang font terbundle lokal.",
+      "text": "Font terbundle dipakai 1 Inter dan Instrument Serif tersedia lokal, jadi fallback unduh tidak terpicu."
+    },
+    {
+      "path": "/home/hatch/workspace/jendral-visual-design/runtime-tests/carousel/out/slide-04.jpg",
+      "bytes": 77112,
+      "type": "list",
+      "alt": "Daftar bukti keluaran uji carousel.",
+      "text": "Bukti keluaran Slide JPEG 1080x1350 Contact sheet PNG Manifest JSON"
+    },
+    {
+      "path": "/home/hatch/workspace/jendral-visual-design/runtime-tests/carousel/out/slide-05.jpg",
+      "bytes": 77914,
+      "type": "cta",
+      "alt": "Slide penutup ajakan menyimpan hasil uji.",
+      "text": "Simpan hasil uji ini sebagai bukti."
+    }
+  ],
+  "contactSheet": "/home/hatch/workspace/jendral-visual-design/runtime-tests/carousel/out/contact-sheet.png",
+  "coverGrid": "/home/hatch/workspace/jendral-visual-design/runtime-tests/carousel/out/cover-grid.png",
+  "warnings": []
+}

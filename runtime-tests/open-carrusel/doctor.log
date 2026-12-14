@@ -1,0 +1,8 @@
+
+  ✓  Node           v24.22.1
+  ✗  Claude CLI     not found — install from https://docs.anthropic.com/en/docs/claude-code
+  ✗  Dependencies   node_modules missing — run `/start` or `npm install`
+  ✗  Data files     none seeded — run `/start` or `npm run setup`
+  ✓  Port 3000      free
+
+  3 required checks failed.
