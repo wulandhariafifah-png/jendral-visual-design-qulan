@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WakuWaku - Manga Panel Layout Editor</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #1a1a2e;
+      color: #e0e0e0;
+      overflow: hidden;
+      height: 100vh;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1a1a2e, #2c2c54);
+      padding: 8px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      border-bottom: 1px solid #3a3a5c;
+    }
+
+    header h1 {
+      font-size: 20px;
+      color: #ffffff;
+      letter-spacing: 1px;
+    }
+
+    header h1 span {
+      color: #e67e22;
+      font-weight: 300;
+    }
+
+    header .subtitle {
+      font-size: 12px;
+      color: #8888aa;
+    }
+
+    #toolbar {
+      background: #222240;
+      padding: 6px 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid #3a3a5c;
+      min-height: 40px;
+    }
+
+    .toolbar-group {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .toolbar-group label {
+      font-size: 11px;
+      color: #aaa;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      margin-right: 2px;
+    }
+
+    .toolbar-divider {
+      width: 1px;
+      height: 24px;
+      background: #3a3a5c;
+      margin: 0 4px;
+    }
+
+    select, input[type="number"] {
+      background: #2a2a4a;
+      border: 1px solid #4a4a6a;
+      color: #e0e0e0;
+      padding: 3px 6px;
+      border-radius: 4px;
+      font-size: 12px;
+      min-width: 60px;
+    }
+
+    input[type="color"] {
+      width: 28px;
+      height: 24px;
+      border: 1px solid #4a4a6a;
+      border-radius: 4px;
+      cursor: pointer;
+      background: none;
+      padding: 1px;
+    }
+
+    button {
+      background: #3a6b8c;
+      border: none;
+      color: #fff;
+      padding: 4px 10px;
+      border-radius: 4px;
+      font-size: 12px;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    button:hover {
+      background: #4a8bb0;
+    }
+
+    button:active {
+      background: #2a5a7a;
+    }
+
+    #workspace {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 20px;
+      overflow: auto;
+      height: calc(100vh - 90px);
+    }
+
+    #canvas-wrapper {
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+      border-radius: 2px;
+    }
+
+    #canvas-container {
+      display: block;
+    }
+
+    .status-bar {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      background: #1a1a2e;
+      border-top: 1px solid #3a3a5c;
+      padding: 2px 12px;
+      font-size: 11px;
+      color: #8888aa;
+      display: flex;
+      justify-content: space-between;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      #toolbar {
+        padding: 4px 8px;
+        gap: 4px;
+      }
+      .toolbar-group label {
+        display: none;
+      }
+      select, input[type="number"] {
+        min-width: 40px;
+        font-size: 11px;
+      }
+      button {
+        padding: 3px 6px;
+        font-size: 11px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>WakuWaku <span>- Manga Panel Layout Editor</span></h1>
+    <span class="subtitle">Click &amp; drag to create panels</span>
+  </header>
+
+  <div id="toolbar"></div>
+
+  <div id="workspace">
+    <div id="canvas-wrapper">
+      <canvas id="canvas-container"></canvas>
+    </div>
+  </div>
+
+  <div class="status-bar">
+    <span id="status-panel-count">Panels: 0</span>
+    <span id="status-cursor">Click to create panels</span>
+    <span id="status-save">Auto-save: on</span>
+  </div>
+
+  <!-- Dependencies -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fabric.js/5.3.1/fabric.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+  <!-- App Modules -->
+  <script src="src/page.js"></script>
+  <script src="src/panel.js"></script>
+  <script src="src/canvas.js"></script>
+  <script src="src/templates.js"></script>
+  <script src="src/exporter.js"></script>
+  <script src="src/storage.js"></script>
+  <script src="src/toolbar.js"></script>
+  <script src="src/app.js"></script>
+
+</body>
+</html>
